@@ -1,0 +1,13 @@
+{
+	"name": "rwdev/spa-block-builder",
+	"type": "project",
+	"require": {
+		"php": ">=8.2",
+		"vlucas/phpdotenv": "^5.5"
+	},
+	"autoload": {
+		"psr-4": {
+			"RWDev\\SPABlockBuilder\\": "src/"
+		}
+	}
+}
