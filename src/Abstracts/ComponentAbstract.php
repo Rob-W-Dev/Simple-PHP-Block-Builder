@@ -11,6 +11,11 @@ abstract class ComponentAbstract implements Component
     protected string $directory;
     protected string $name;
 
+    public function __invoke(?array $data = [])
+    {
+        $this->render($data);
+    }
+
     public function render(array $data = []): void
     {
         extract($data);
