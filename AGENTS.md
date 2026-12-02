@@ -1,0 +1,1 @@
+This project is meant to be a simple PHP block builder, and advice and development should follow best and common practices such as design patterns and BEM convention to acheive a fully consistent and deterministic and semantic system.

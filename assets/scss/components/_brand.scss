@@ -1,0 +1,24 @@
+@use "../settings/variables" as *;
+
+// Brand mark shared by the site header and footer.
+.brand {
+	display: inline-flex;
+	align-items: center;
+	gap: $spacer * 0.5;
+	font-size: $h5-font-size;
+	font-weight: $font-weight-bold;
+	color: inherit;
+	text-decoration: none;
+
+	&__mark {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 2rem;
+		height: 2rem;
+		border-radius: $border-radius;
+		background-color: $primary;
+		color: $white;
+		font-weight: $font-weight-bold;
+	}
+}

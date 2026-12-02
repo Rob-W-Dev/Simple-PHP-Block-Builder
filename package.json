@@ -1,0 +1,15 @@
+{
+	"name": "spa-block-builder-assets",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Front-end asset pipeline for the SPA block builder",
+	"scripts": {
+		"build": "npm run build:css",
+		"build:css": "sass --no-source-map --quiet-deps --style=compressed --load-path=node_modules assets/scss/main.scss public/dist/css/main.css",
+		"watch:css": "sass --watch --source-map --quiet-deps --load-path=node_modules assets/scss/main.scss:public/dist/css/main.css"
+	},
+	"devDependencies": {
+		"bootstrap": "^5.3.8",
+		"sass": "^1.89.2"
+	}
+}

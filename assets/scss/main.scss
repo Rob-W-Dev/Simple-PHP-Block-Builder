@@ -1,0 +1,15 @@
+// Entry point: theme settings (which forwards Bootstrap) -> project components.
+//
+// Convention:
+//   settings/   Bootstrap variable overrides, forwarded with Bootstrap
+//   components/ One BEM block per partial, named after its template
+//               (.brand, .site-header, .hero, .site-footer)
+// Prefer changing settings over writing new CSS. Use Bootstrap utilities for
+// layout and spacing in templates.
+
+@use "settings/variables";
+
+@use "components/brand";
+@use "components/site-header";
+@use "components/hero";
+@use "components/site-footer";

@@ -1,0 +1,31 @@
+// Theme settings. Bootstrap is forwarded here with our overrides, so every
+// module that @uses this file shares one configured Bootstrap instance and its
+// variables/mixins. Bootstrap CSS is emitted once, from main.scss.
+// Prefer adjusting these values over writing new CSS.
+@forward "bootstrap/scss/bootstrap" with (
+	// Colour
+	$primary: #4f46e5,
+	$secondary: #64748b,
+	$info: #0ea5e9,
+	$warning: #f59e0b,
+	$dark: #0f172a,
+	$body-color: #1e293b,
+	$link-color: #4f46e5,
+
+	// Typography
+	$font-family-sans-serif: (system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif),
+	$headings-font-weight: 700,
+	$headings-line-height: 1.15,
+	$display-font-weight: 800,
+	$lead-font-size: 1.25rem,
+
+	// Shape and buttons
+	$border-radius: 0.625rem,
+	$border-radius-lg: 0.875rem,
+	$btn-font-weight: 600,
+	$btn-padding-y-lg: 0.75rem,
+	$btn-padding-x-lg: 1.5rem,
+
+	// Effects
+	$enable-shadows: true
+);

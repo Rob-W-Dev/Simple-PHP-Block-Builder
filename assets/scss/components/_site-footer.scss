@@ -1,0 +1,38 @@
+@use "../settings/variables" as *;
+
+// Dark site footer.
+.site-footer {
+	padding-block: $spacer * 5 $spacer * 3;
+	background-color: $dark;
+	color: rgba($white, 0.7);
+
+	.brand {
+		color: $white;
+	}
+
+	&__heading {
+		margin-bottom: $spacer;
+		color: $white;
+		font-size: $font-size-sm;
+		font-weight: $font-weight-semibold;
+		letter-spacing: 0.05em;
+		text-transform: uppercase;
+	}
+
+	&__link {
+		color: rgba($white, 0.7);
+		text-decoration: none;
+
+		&:hover,
+		&:focus-visible {
+			color: $white;
+		}
+	}
+
+	&__legal {
+		margin-top: $spacer * 3;
+		padding-top: $spacer;
+		border-top: $border-width solid rgba($white, 0.12);
+		font-size: $font-size-sm;
+	}
+}

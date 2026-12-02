@@ -1,17 +1,25 @@
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<?php
 
-<header class="border-bottom bg-body">
+/**
+ * Site header.
+ *
+ * Styling lives in assets/scss/components/_site-header.scss and _brand.scss.
+ */
+?>
+<link href="/dist/css/main.css" rel="stylesheet">
+
+<header class="site-header">
 	<nav class="container d-flex flex-wrap align-items-center justify-content-between gap-3 py-3" aria-label="Main navigation">
-		<a class="d-inline-flex align-items-center gap-2 text-decoration-none text-dark" href="#home">
-			<span class="d-inline-flex align-items-center justify-content-center rounded-3 bg-primary px-2 py-1 fw-bold text-white" aria-hidden="true">B</span>
-			<span class="fs-5 fw-semibold">Brightside</span>
+		<a class="brand" href="#home">
+			<span class="brand__mark" aria-hidden="true">B</span>
+			<span>Brightside</span>
 		</a>
 
-		<div class="d-flex flex-wrap align-items-center justify-content-center gap-3 gap-md-4">
-			<a class="text-decoration-none text-secondary" href="#features">Features</a>
-			<a class="text-decoration-none text-secondary" href="#about">About</a>
-			<a class="text-decoration-none text-secondary" href="#resources">Resources</a>
-			<a class="rounded-3 bg-primary px-3 py-2 text-decoration-none text-white fw-semibold" href="#get-started">Get started</a>
-		</div>
+		<ul class="site-header__nav nav align-items-center gap-1 gap-md-3">
+			<li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+			<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+			<li class="nav-item"><a class="nav-link" href="#resources">Resources</a></li>
+			<li class="nav-item ms-md-2"><a class="btn btn-primary" href="#get-started">Get started</a></li>
+		</ul>
 	</nav>
 </header>
